@@ -1,6 +1,6 @@
 # Hola, soy Fabricio Lennart Flores Ledezma 👋
 
-**Data Specialist** 👨🏻‍💻 | Estudiante de Ingeniería de Software 🎓 | 2.5 años de experiencia
+**Data Specialist** 👨🏻‍💻 | Estudiante de Ingeniería de Software 🎓 | 3.5 años de experiencia
 
 📍 São Paulo, Brasil  
 🎂 24 años  
