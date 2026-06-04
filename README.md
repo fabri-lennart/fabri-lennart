@@ -1,40 +1,22 @@
-# Hola, soy Fabricio Lennart Flores Ledezma 👋
+## 🛠️ Technical Stack & Core Competencies
 
-**Data Specialist** 👨🏻‍💻 | Estudiante de Ingeniería de Software 🎓 | 3.5 años de experiencia
-
-📍 São Paulo, Brasil  
-🎂 24 años  
-📫 **fabrilennart@gmail.com**
+🐍 Python 🗄️ SQL | ❄️ Snowflake | ⚡ Kestra | ☁️ GCP | 🐳 Docker | 🐧 Linux | 🔧 Bash | 🔬 KNIME | 🔀 Git | 🦀 Rust `[Future]`
 
 ---
 
-### 🛠️ Tecnologías
+### 🚀 Domain Expertise & Engineering Capabilities
 
-![Python](https://img.shields.io/badge/Python-458588?style=for-the-badge&logo=python&logoColor=white)
-![Golang](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-98971a?style=for-the-badge&logo=sql&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-076678?style=for-the-badge&logo=lua&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-458588?style=for-the-badge&logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-076678?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Nushell](https://img.shields.io/badge/Nushell-98971a?style=for-the-badge&logo=nuxt.js&logoColor=white)
-![Neovim](https://img.shields.io/badge/Neovim-b8bb26?style=for-the-badge&logo=neovim&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-458588?style=for-the-badge&logo=docker&logoColor=white)
-![Airflow](https://img.shields.io/badge/Airflow-d65d0e?style=for-the-badge&logo=apache-airflow&logoColor=white)
-![Kestra](https://img.shields.io/badge/Kestra-d65d0e?style=for-the-badge&logo=kestra&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-00AA55?style=for-the-badge&logo=mongodb&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-458588?style=for-the-badge&logo=tableau&logoColor=white)
-![Git](https://img.shields.io/badge/Git-076678?style=for-the-badge&logo=git&logoColor=white)
-![Cloud](https://img.shields.io/badge/Cloud-98971a?style=for-the-badge&logo=amazonaws&logoColor=white)
+#### ⚙️ Data Pipeline Engineering
+*   **End-to-End ETL/ELT Pipelines:** Architecting scalable, robust, and automated data pipelines from ingestion to analytics-ready layers.
+*   **Data Warehouse Modeling:** Designing optimized structures within **Snowflake** to support high-performance data operations.
+*   **Advanced Orchestration:** Leveraging **Kestra** to eliminate manual tasks and streamline complex data workflows seamlessly.
 
----
+#### 🤖 Automation & AI Solutions
+*   **Intelligent AI Agents:** Building context-aware, autonomous AI agents to transform manual operations into business competitive advantages.
+*   **Workflow Automation:** Designing event-driven systems that connect disparate applications, databases, and APIs without friction.
+*   **Advanced Web Scraping:** Developing custom, resilient data extraction pipelines to harvest unstructured web data at scale.
 
-### 🎯 Intereses
-
-- 💻 Ingeniería de Datos
-- ⚙️ DevOps & SysAdmin
-- 🐧 Linux & Terminal
-- 🚀 Automatización y eficiencia
-
----
-
-*"Theory and practice sometimes clash. And when that happens, theory loses. Every single time." - Linus Torvalds*
+#### 🐧 Infrastructure & System Operations
+*   **Containerization & DevOps:** Packaging environments and microservices using **Docker** for consistent, platform-agnostic deployments.
+*   **Linux & Shell Scripting:** Fluent in **Linux** environments, writing efficient **Bash** scripts to handle system-level automations and cron jobs.
+*   **Version Control:** Strict adherence to **Git** best practices, ensuring clean codebases, continuous integration, and collaborative efficiency.
