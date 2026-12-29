@@ -2,14 +2,6 @@
 <img src="https://komarev.com/ghpvc/?username=fabri-lennart&style=for-the-badge&color=6a7f30&label=VISITORS" alt="visitors"/>
 </div>
 
-<div align="center">
-
-https://github.com/user-attachments/assets/0f4c34fb-a059-4a81-a7a3-9c9ad189298e
-
-[Watch the introduction with sound ↗](https://fabri-lennart.github.io/landing-page-fabri/src/media/fabricio-intro-voice.mp4?v=5)
-
-</div>
-
 <h1 align="center">Hi, I'm Fabricio</h1>
 
 <h4 align="center">
