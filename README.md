@@ -44,15 +44,16 @@ I care about what happens **after the model leaves the notebook** — the data i
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffabri-lennart&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=172b1a&labelColor=c7d6a9"/>
-<img src="https://img.shields.io/github/followers/fabri-lennart?style=for-the-badge&color=172b1a&labelColor=6a7f30&label=FOLLOWERS"/>
-<img src="https://img.shields.io/github/stars/fabri-lennart?style=for-the-badge&color=172b1a&labelColor=29442c&label=TOTAL%20STARS"/>
+<img alt="Public repositories" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Ffabri-lennart&query=%24.public_repos&label=PUBLIC%20REPOS&style=for-the-badge&color=172b1a&labelColor=c7d6a9"/>
+<img alt="GitHub followers" src="https://img.shields.io/github/followers/fabri-lennart?style=for-the-badge&color=172b1a&labelColor=6a7f30&label=FOLLOWERS"/>
+<img alt="Total GitHub stars" src="https://img.shields.io/github/stars/fabri-lennart?style=for-the-badge&color=172b1a&labelColor=29442c&label=TOTAL%20STARS"/>
 
-<img width="430" src="https://github-readme-stats.vercel.app/api?username=fabri-lennart&cache_seconds=14400&show_icons=true&hide_title=true&rank_icon=github&include_all_commits=true&bg_color=172b1a&text_color=ffffff&title_color=c7d6a9&icon_color=6a7f30&border_color=29442c&border_radius=10"/>
-<img width="430" src="https://github-contributor-stats.vercel.app/api?username=fabri-lennart&limit=2&combine_all_yearly_contributions=true&bg_color=172b1a&text_color=ffffff&title_color=c7d6a9&border_color=29442c&border_radius=10"/>
+<p>
+  <img src="./assets/github-activity.svg" width="360" alt="Public commits, pull requests, issues and most active repositories"/>
+  <img src="./assets/github-languages.svg" width="360" alt="Top languages by code size in my original public repositories"/>
+</p>
 
-<img width="430" height="167" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fabri-lennart&cache_seconds=14400&layout=compact&langs_count=6&card_width=430&bg_color=172b1a&text_color=ffffff&title_color=c7d6a9&border_color=29442c&border_radius=10"/>
-<img width="430" height="167" src="https://streak-stats.demolab.com/?user=fabri-lennart&background=172b1a&border=29442c&stroke=29442c&ring=6a7f30&fire=c7d6a9&currStreakLabel=c7d6a9&currStreakNum=ffffff&sideLabels=ffffff&sideNums=ffffff&dates=6a7f30&border_radius=10"/>
+<img width="430" height="167" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=fabri-lennart&background=172b1a&border=29442c&stroke=29442c&ring=6a7f30&fire=c7d6a9&currStreakLabel=c7d6a9&currStreakNum=ffffff&sideLabels=ffffff&sideNums=ffffff&dates=6a7f30&border_radius=10"/>
 
 </div>
 

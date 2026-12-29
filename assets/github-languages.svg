@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 218" width="360" height="218" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Top languages</title><desc id="desc">HTML: 29.7%. Lua: 29.4%. CSS: 17.5%. Python: 16.9%. JavaScript: 6.4%. Shell: 0.1%</desc>
+<rect x=".5" y=".5" width="359" height="217" rx="10" fill="#172b1a" stroke="#29442c"/>
+<text x="19" y="32" font-size="21" fill="#f4f1ea" font-weight="700" text-anchor="start">Top languages</text>
+<text x="19" y="54" font-size="14" fill="#c7d6a9" font-weight="400" text-anchor="start">Share of code bytes in original public repos</text>
+<text x="19" y="81" font-size="15" fill="#f4f1ea" font-weight="400" text-anchor="start">HTML</text>
+<rect x="168" y="74" width="119" height="5" rx="2.5" fill="#344b36"/>
+<rect x="168" y="74" width="35.34" height="5" rx="2.5" fill="#a7c18c"/>
+<text x="341" y="81" font-size="14" fill="#f4f1ea" font-weight="400" text-anchor="end">29.7%</text>
+<text x="19" y="104" font-size="15" fill="#f4f1ea" font-weight="400" text-anchor="start">Lua</text>
+<rect x="168" y="97" width="119" height="5" rx="2.5" fill="#344b36"/>
+<rect x="168" y="97" width="34.96" height="5" rx="2.5" fill="#a7c18c"/>
+<text x="341" y="104" font-size="14" fill="#f4f1ea" font-weight="400" text-anchor="end">29.4%</text>
+<text x="19" y="127" font-size="15" fill="#f4f1ea" font-weight="400" text-anchor="start">CSS</text>
+<rect x="168" y="120" width="119" height="5" rx="2.5" fill="#344b36"/>
+<rect x="168" y="120" width="20.80" height="5" rx="2.5" fill="#a7c18c"/>
+<text x="341" y="127" font-size="14" fill="#f4f1ea" font-weight="400" text-anchor="end">17.5%</text>
+<text x="19" y="150" font-size="15" fill="#f4f1ea" font-weight="400" text-anchor="start">Python</text>
+<rect x="168" y="143" width="119" height="5" rx="2.5" fill="#344b36"/>
+<rect x="168" y="143" width="20.13" height="5" rx="2.5" fill="#a7c18c"/>
+<text x="341" y="150" font-size="14" fill="#f4f1ea" font-weight="400" text-anchor="end">16.9%</text>
+<text x="19" y="173" font-size="15" fill="#f4f1ea" font-weight="400" text-anchor="start">JavaScript</text>
+<rect x="168" y="166" width="119" height="5" rx="2.5" fill="#344b36"/>
+<rect x="168" y="166" width="7.60" height="5" rx="2.5" fill="#a7c18c"/>
+<text x="341" y="173" font-size="14" fill="#f4f1ea" font-weight="400" text-anchor="end">6.4%</text>
+<text x="19" y="196" font-size="15" fill="#f4f1ea" font-weight="400" text-anchor="start">Shell</text>
+<rect x="168" y="189" width="119" height="5" rx="2.5" fill="#344b36"/>
+<rect x="168" y="189" width="0.16" height="5" rx="2.5" fill="#a7c18c"/>
+<text x="341" y="196" font-size="14" fill="#f4f1ea" font-weight="400" text-anchor="end">0.1%</text>
+</svg>
